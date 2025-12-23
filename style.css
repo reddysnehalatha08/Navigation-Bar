@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    background-color: rgba(128, 128, 128, 0.8); 
+    width: 100%;
+    position: fixed;
+    top: 50px;
+    padding: 10px;
+}
+
+li{
+    flex: 1;
+    
+}
+
+li a{
+    text-decoration: none;
+    display:block;
+    padding: 15px;
+    text-align: center;
+    color: aliceblue;
+    font-size: large;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+li a:hover{
+    background-color: lightskyblue;
+    color:black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
